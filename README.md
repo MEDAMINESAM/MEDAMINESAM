@@ -1,57 +1,49 @@
 <div align="center">
-  <img src="https://media.giphy.com/media/QkR45L09D9hY5Hl5Fz/giphy.gif" width="300" height="200" alt="Animated character coding with a snake">
-  <h1>Hey, I'm Mohamed Amine! <img src="https://media.giphy.com/media/hvRJCLFzjrwpW/giphy.gif" width="50" height="50"></h1>
-  
-  <p>17-year-old passionate about Machine Learning and creating innovative projects.</p>
+  <h1>🔥 Mohamed Amine 🔥</h1>
+  <p>17-Year-Old Machine Learning Enthusiast | Coding with Passion</p>
+  <img src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" alt="Coding Anime GIF" width="300"/>
 </div>
 
 ---
 
-<div align="center">
-  <img src="https://media.giphy.com/media/LnQ2eJ5yv5P49Uv87n/giphy.gif" alt="Typing text animation">
-  <h2><a href="https://github.com/MohamedAmine">Here's a little about me...</a></h2>
-</div>
+### 👨‍💻 About Me
+Hey there! I'm **Mohamed Amine**, a 17-year-old coder with a burning passion for **Machine Learning** and building innovative projects. I love diving into the world of algorithms, data, and creating solutions that make an impact. Inspired by the sleek and vibrant energy of Redmi, my coding journey is all about precision, creativity, and a touch of flair! 🌟
 
-- 🔭 I’m currently focused on expanding my skills in Machine Learning.
-- 🌱 I'm a student who loves to learn and build things.
-- ⚡ Fun fact: I enjoy solving complex problems and turning ideas into reality.
-
----
-
-### 💻 My Tech Stack
-
-<div align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python Badge">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript Badge">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5 Badge">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3 Badge">
-</div>
-
-<br>
+- 🌍 Based in: [Your Location]
+- 💻 Currently exploring: Machine Learning, Deep Learning, and Web Development
+- 🎯 Goal: Building AI-powered solutions that solve real-world problems
+- ⚡ Fun fact: I vibe with anime and love the idea of coding with a "flame sneak" energy—fast, fiery, and stealthy!
 
 ---
 
-### My GitHub Stats
+### 🛠️ Tech Stack
+Here’s what I wield in my coding arsenal:
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MohamedAmine&show_icons=true&theme=vue-dark&hide_border=true&count_private=true" alt="MohamedAmine's GitHub stats">
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-flat&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-flat&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-flat&logo=css3&logoColor=white" alt="CSS"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-flat&logo=html5&logoColor=white" alt="HTML"/>
+</p>
 
 ---
 
-### 🐍 Snake Animation
+### 🚀 What I'm Working On
+- 🔍 Diving deeper into **Machine Learning** models and frameworks like TensorFlow and PyTorch
+- 🌐 Crafting sleek web apps with **JavaScript**, **HTML**, and **CSS**
+- 🔥 Experimenting with creative projects that blend AI and anime-inspired aesthetics
+
+---
+
+### 📫 Connect with Me
+Let’s team up or chat about code, anime, or tech!
+- 📧 Email: [Your Email]
+- 💬 Discord: [Your Discord ID]
+- 🐦 X: [Your X Handle]
+
+---
 
 <div align="center">
-  <img src="https://github.com/MohamedAmine/MohamedAmine/blob/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake">
-</div>
-
-<br>
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/your-linkedin-profile" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="https://twitter.com/your-twitter-handle" target="_blank">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter">
-  </a>
+  <h3>🔥 Keep Coding, Stay Fiery! 🔥</h3>
+  <img src="https://media.giphy.com/media/KAq5w47R9rmTuvWOWa/giphy.gif" alt="Anime Flame GIF" width="200"/>
 </div>
